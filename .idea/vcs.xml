@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/src/fath_pivot_mount_description" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/flir_camera_driver" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/husky" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/husky_cartographer_navigation" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/husky_customization" vcs="Git" />
+  </component>
+</project>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="melodic-docker (9085e314-b965-4dab-ae0e-63b19ff27b3a)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/husky_ws" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="noetic-docker (cfa5b288-ab9f-4e41-86a3-6d7bdc059a66)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/husky_ws" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="喷浆机器人 (c13a2a15-45f6-43fa-92f0-cc4d3d7f0f06)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/husky_ws" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+  </component>
+</project>
